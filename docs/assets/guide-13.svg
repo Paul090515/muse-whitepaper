@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 676 170" aria-label="同一份材料写给两类人。选依据，核准正确版。内部稿，写清交接时刻。公开稿，删去内部信息" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif"><rect width="676" height="170" fill="#f1f5ff" rx="12"/><text x="17" y="31" font-weight="600" font-size="16" fill="#3c63a7">图 13</text><text x="83" y="32" font-size="19" font-weight="bold" fill="#182e54">同一份材料写给两类人</text><g transform="translate(17 49)"><rect width="198" height="104" rx="10" fill="#fff" stroke="#bacdf5"/>
+  <circle cx="24" cy="28" r="12" fill="#e3ecff"/><text x="24" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="#213d80">1</text>
+  <text x="45" y="34" font-size="16" fill="#3159a7">选依据</text>
+  <text x="14" y="78" font-size="18" font-weight="600" fill="#182e54">核准正确版</text></g><g transform="translate(239 49)"><rect width="198" height="104" rx="10" fill="#fff" stroke="#bacdf5"/>
+  <circle cx="24" cy="28" r="12" fill="#e3ecff"/><text x="24" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="#213d80">2</text>
+  <text x="45" y="34" font-size="16" fill="#3159a7">内部稿</text>
+  <text x="14" y="78" font-size="18" font-weight="600" fill="#182e54">写清交接时刻</text></g><g transform="translate(461 49)"><rect width="198" height="104" rx="10" fill="#124b99" stroke="#124b99"/>
+  <circle cx="24" cy="28" r="12" fill="#ffd08a"/><text x="24" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="#213d80">3</text>
+  <text x="45" y="34" font-size="16" fill="#dfecff">公开稿</text>
+  <text x="14" y="78" font-size="18" font-weight="600" fill="#f9fbff">删去内部信息</text></g><path fill="none" d="M221 100h12m-5-5 5 5-5 5M443 100h12m-5-5 5 5-5 5" stroke="#627fba" stroke-width="2.5"/></svg>

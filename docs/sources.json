@@ -1,0 +1,102 @@
+[
+  {
+    "url": "https://muse.ai/",
+    "label": "Muse 官网",
+    "chapters": [
+      "01"
+    ]
+  },
+  {
+    "url": "https://www.meta.com/help/superintelligence/1331373868832401/",
+    "label": "Meta 帮助中心 · 开始使用 Muse",
+    "chapters": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "12",
+      "13",
+      "20"
+    ]
+  },
+  {
+    "url": "https://www.meta.com/help/superintelligence/1126304576638594/",
+    "label": "Muse 在 Mac 上如何工作",
+    "chapters": [
+      "06",
+      "07",
+      "08",
+      "09",
+      "10"
+    ]
+  },
+  {
+    "url": "https://www.meta.com/help/superintelligence/1687253048996149/",
+    "label": "Muse 连接器设置",
+    "chapters": [
+      "10"
+    ]
+  },
+  {
+    "url": "https://www.meta.com/help/superintelligence/2124746764949121/",
+    "label": "Meta 帮助中心 · Muse 怎样浏览网页",
+    "chapters": [
+      "11"
+    ]
+  },
+  {
+    "url": "https://www.meta.com/help/superintelligence/1149305437517250/",
+    "label": "Muse 邮箱地址说明",
+    "chapters": [
+      "14"
+    ]
+  },
+  {
+    "url": "https://www.meta.com/help/superintelligence/1385290430137537/",
+    "label": "Muse 的权限与审批",
+    "chapters": [
+      "14",
+      "15",
+      "16",
+      "18",
+      "20"
+    ]
+  },
+  {
+    "url": "https://www.meta.com/help/superintelligence/1484325780075655/",
+    "label": "Muse 提醒与定时任务",
+    "chapters": [
+      "15"
+    ]
+  },
+  {
+    "url": "https://www.meta.com/help/superintelligence/2797651547267109/",
+    "label": "Muse 内置技能说明",
+    "chapters": [
+      "16"
+    ]
+  },
+  {
+    "url": "https://www.meta.com/help/superintelligence/2225571704857152/",
+    "label": "管理 Muse 数据",
+    "chapters": [
+      "17"
+    ]
+  },
+  {
+    "url": "https://www.meta.com/help/superintelligence/1047255454427887/",
+    "label": "Muse 隐私、安全与数据控制",
+    "chapters": [
+      "17",
+      "18"
+    ]
+  },
+  {
+    "url": "https://www.meta.com/help/superintelligence/2074655449783957/",
+    "label": "Meta 帮助中心 · 创建和分享 Muse Spaces",
+    "chapters": [
+      "19"
+    ]
+  }
+]

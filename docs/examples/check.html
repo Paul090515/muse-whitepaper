@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>河畔摄影散步 · 行程核对表</title>
+<style>
+:root{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:#192923;background:#f2f7f3;font-synthesis:none;--ink:#193128;--muted:#536a5f;--green:#26724c;--line:#d4e1d8}
+*{box-sizing:border-box}body{margin:0;padding:clamp(16px,4vw,42px);background:radial-gradient(ellipse at 95% 0,#e1efe4,transparent 38%),#f2f7f3}main{width:min(900px,100%);margin:auto}
+header{max-width:760px;margin-bottom:18px}.kicker{color:#26724c;font-size:.82rem;font-weight:760;letter-spacing:.08em}h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.18;margin:.42rem 0 .65rem}p{line-height:1.6;color:var(--muted);margin:.4rem 0}
+.note{padding:12px 15px;border:1px solid #b9d2c0;border-left:4px solid #37845a;border-radius:10px;background:#edf6ef;color:#274a35}
+.toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:16px 0}
+button{min-height:44px;border:0;border-radius:9px;padding:10px 15px;font:inherit;font-weight:700;color:white;background:var(--green);cursor:pointer}button:hover{background:#1c5c3c}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #6aac7a;outline-offset:3px}.secondary{color:#245f3c;background:#e3f0e7;border:1px solid #c4ddcb}.hint{font-size:.9rem;color:var(--muted)}
+.card{padding:15px;border:1px solid var(--line);border-radius:12px;background:white;box-shadow:0 6px 18px #203b2909}
+table{width:100%;border-collapse:collapse;text-align:left}caption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}th,td{padding:8px 7px;border-bottom:1px solid var(--line)}thead th{color:#536a5f;background:#f1f6f2;font-size:.82rem}tbody th{white-space:nowrap}
+input{width:76px;min-height:42px;padding:7px;border:1px solid #bdcfc2;border-radius:7px;font:inherit;font-variant-numeric:tabular-nums;color:var(--ink)}input[aria-invalid=true]{border:2px solid #ae2935;background:#fff4f4}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:13px}.metric{padding:11px;background:#f1f7f2;border-radius:9px}.metric span{display:block;color:var(--muted);font-size:.85rem}.metric strong{display:block;margin-top:3px;color:#225d3b;font-size:1.05rem;font-variant-numeric:tabular-nums}
+#status{margin-top:12px;padding:10px 12px;border-radius:9px;background:#eff5f0;color:#28563a;font-weight:690}#status.error{background:#fff1f1;color:#9e2330}.rowbad{background:#fff5f5}.err{display:block;color:#9e2330;font-size:.77rem}.err[hidden]{display:none}
+footer{margin-top:15px;font-size:.88rem;color:var(--muted)}footer a{color:#286a47}
+@media(max-width:520px){body{padding:17px 13px}th,td{padding:7px 4px}input{width:66px;padding:5px}.card{padding:11px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
+</style>
+</head>
+<body><main>
+<header><div class="kicker">离线练习 · 仅在本页计算</div><h1>河畔摄影散步 · 行程核对表</h1>
+<p>09:00 在旧桥北口集合。总时长为90分钟，目标结束时间10:30。先试初稿，再核对修正版。</p>
+<p class="note"><strong>核对方法</strong>　每段从上一段结束时开始，输入的都是分钟数。拍摄误写45分钟时，行程将晚 10 分钟结束。</p></header>
+<div class="toolbar"><button id="repair" type="button">载入初稿</button><button id="reset" type="button" class="secondary">恢复正确版</button><span class="hint">每项仅接受 1–180 的整数。</span></div>
+<section class="card" aria-label="活动行程时间表">
+<table><caption>河畔摄影散步五段行程的分钟数</caption><thead><tr><th scope="col">环节</th><th scope="col">分钟</th><th scope="col">起止时间</th></tr></thead><tbody>
+<tr data-row><th scope="row">签到</th><td><label class="sr" for="m1">签到分钟</label><input id="m1" data-minutes type="text" inputmode="numeric" autocomplete="off" value="10"><span class="err" data-error hidden></span></td><td data-time>—</td></tr>
+<tr data-row><th scope="row">步行</th><td><label class="sr" for="m2">步行分钟</label><input id="m2" data-minutes type="text" inputmode="numeric" autocomplete="off" value="15"><span class="err" data-error hidden></span></td><td data-time>—</td></tr>
+<tr data-row><th scope="row">拍摄</th><td><label class="sr" for="m3">拍摄分钟</label><input id="m3" data-minutes type="text" inputmode="numeric" autocomplete="off" value="45"><span class="err" data-error hidden></span></td><td data-time>—</td></tr>
+<tr data-row><th scope="row">分享</th><td><label class="sr" for="m4">分享分钟</label><input id="m4" data-minutes type="text" inputmode="numeric" autocomplete="off" value="20"><span class="err" data-error hidden></span></td><td data-time>—</td></tr>
+<tr data-row><th scope="row">返程</th><td><label class="sr" for="m5">返程分钟</label><input id="m5" data-minutes type="text" inputmode="numeric" autocomplete="off" value="10"><span class="err" data-error hidden></span></td><td data-time>—</td></tr>
+</tbody></table>
+<div class="grid"><div class="metric"><span>总时长</span><strong id="total">—</strong></div><div class="metric"><span>计划结束</span><strong id="finish">—</strong></div></div>
+<p id="status" role="status" aria-live="polite">正在计算行程。</p>
+</section>
+<footer>关闭页面后不保留本次输入。<br><a id="back" href="../index.html#task-2">返回《Muse 使用白皮书》</a></footer>
+</main>
+<style>.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>
+<script>
+'use strict';
+(()=>{
+ const start=9*60,goal=90,initial=[10,15,45,20,10],correct=[10,15,35,20,10];
+ const rows=[...document.querySelectorAll('[data-row]')],inputs=[...document.querySelectorAll('[data-minutes]')],status=document.querySelector('#status');
+ const fmt=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
+ const parse=s=>/^[1-9]\d{0,2}$/.test(s.trim())&&Number(s)<=180?Number(s):null;
+ function calculate(){
+  const vals=[],invalid=[];
+  inputs.forEach((input,i)=>{
+   const n=parse(input.value),err=rows[i].querySelector('[data-error]');
+   input.setAttribute('aria-invalid',String(n===null));err.hidden=n!==null;err.textContent=n===null?'请输入 1–180 的正整数':'';
+   rows[i].classList.toggle('rowbad',n===null);
+   if(n===null)invalid.push(i+1);else vals.push(n);
+  });
+  const total=document.querySelector('#total'),finish=document.querySelector('#finish');
+  if(invalid.length){rows.forEach((row,i)=>row.querySelector('[data-time]').textContent='—');total.textContent='暂停计算';finish.textContent='—';status.className='error';status.textContent='输入无效，请修正第 '+invalid.join('、')+' 段。总数和起止时间已暂停。';return}
+  let cursor=start;
+  rows.forEach((row,i)=>{const end=cursor+vals[i];row.querySelector('[data-time]').textContent=fmt(cursor)+'–'+fmt(end);cursor=end});
+  const sum=vals.reduce((a,b)=>a+b,0),delta=sum-goal;total.textContent=sum+' 分钟';finish.textContent=fmt(cursor);
+  if(delta>0){status.className='error';status.textContent='超出 '+delta+' 分钟。行程到 '+fmt(cursor)+' 结束，目标是10:30。请核对各段用时。'}
+  else if(delta<0){status.className='';status.textContent='还差 '+(-delta)+' 分钟才到10:30。核对各段是否漏算。'}
+  else{status.className='';status.textContent='行程正好90分钟，10:30结束，时间没有超出目标。'}
+ }
+ inputs.forEach(i=>i.addEventListener('input',calculate));
+ document.querySelector('#repair').addEventListener('click',()=>{initial.forEach((n,i)=>inputs[i].value=String(n));calculate()});
+ document.querySelector('#reset').addEventListener('click',()=>{correct.forEach((n,i)=>inputs[i].value=String(n));calculate()});
+ const back=document.querySelector('#back');back.href=location.protocol==='file:'?'../Muse使用白皮书.html#task-2':'../index.html#task-2';
+ calculate();
+})();
+</script></body></html>
